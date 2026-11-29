@@ -8,3 +8,7 @@ Original Boxes.py von Florian Festi, GPL-3.0-or-later. Engine-Quellcode in engin
 V4: Original sample photographs from Boxes.py, resized for local display.
 
 V5: Modellbilder direkt in index.html eingebettet; kein samples-Ordner erforderlich.
+
+V6: App-Installation und Datei-Teilen. LightBurn zum Teilen zweimal antippen.
+
+V7: DXF in mm, kubische Kurven als Polylinien (0.02 mm Toleranz), CAD-Text statt Schriftkonturen; PNG/JPEG aus SVG.
