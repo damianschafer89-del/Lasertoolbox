@@ -5,3 +5,5 @@ V10 TESTVERSION: replace all deployment files together, but preserve an existing
 V11: compact interface, aligned settings, MaxRects nesting. Existing gallery.json on GitHub should be preserved when updating.
 
 V12: oversized parts are shown on separate diagnostic plates; export blocked if any part exceeds usable area. 3D schematic for ClosedBox and OpenBox only. Preserve gallery.json when updating.
+
+V13: preview-only colours, line widths, pan, zoom and fullscreen. SVG exports unchanged.
