@@ -13,3 +13,5 @@ V11 (2026-11-30): multi-strategy MaxRects rectangular packing and compact respon
 V12 (2026-11-30): plate reference preview, oversize diagnostics, schematic OpenBox assembly.
 
 V13: preview-only colours, line widths, pan, zoom and fullscreen. SVG exports unchanged.
+
+V14: fixed workspace, plate navigation, preview controls and fullscreen overlay.

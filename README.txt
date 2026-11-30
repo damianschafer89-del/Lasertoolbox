@@ -7,3 +7,5 @@ V11: compact interface, aligned settings, MaxRects nesting. Existing gallery.jso
 V12: oversized parts are shown on separate diagnostic plates; export blocked if any part exceeds usable area. 3D schematic for ClosedBox and OpenBox only. Preserve gallery.json when updating.
 
 V13: preview-only colours, line widths, pan, zoom and fullscreen. SVG exports unchanged.
+
+V14: fixed workspace, plate navigation, preview controls and fullscreen overlay.
