@@ -3,3 +3,5 @@ V9 TESTVERSION. Alle Dateien gemeinsam auf HTTPS/GitHub Pages bereitstellen. Kei
 V10 TESTVERSION: replace all deployment files together, but preserve an existing gallery.json on subsequent updates. For photos use a fine-grained GitHub token scoped to the target repository with Contents read/write; select the Pages source branch (root directory required). Token is cleared after each operation. Gallery becomes public after Pages deployment. Do not publish personal/confidential images. Calibration: cut with no extra LightBurn offset; choose effective burn from the slot test or preferably the original BurnTest finger-joint test. Profile backup is JSON. ClosedBox schematic is not an exact CAD model; all other models use cutting previews. Python runtime unchanged. No live GitHub write or physical cut tested.
 
 V11: compact interface, aligned settings, MaxRects nesting. Existing gallery.json on GitHub should be preserved when updating.
+
+V12: oversized parts are shown on separate diagnostic plates; export blocked if any part exceeds usable area. 3D schematic for ClosedBox and OpenBox only. Preserve gallery.json when updating.
