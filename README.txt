@@ -9,3 +9,9 @@ V12: oversized parts are shown on separate diagnostic plates; export blocked if 
 V13: preview-only colours, line widths, pan, zoom and fullscreen. SVG exports unchanged.
 
 V14: fixed workspace, plate navigation, preview controls and fullscreen overlay.
+
+V14.1: Mobile-only layout, fixed minimum preview height, compact controls and mobile navigation. Desktop layout unchanged.
+
+CUTVION V15: based on V14.1. Theme and core UI language preferences are local. Generator metadata and some messages remain untranslated. DXF ASCII LINE/CIRCLE/ARC/LWPOLYLINE (including bulges); unsupported entities rejected. SVG basic geometry with explicit physical size; unsupported styles rejected. Each file is one nesting part. Import/mix always nests. Nested DXF export samples geometry at 0.1 mm intervals, rejects text/compound paths; SVG recommended for exact curves and LightBurn import. Native LBRN2 export not available for imported/nested files. Desktop file handlers and Android share target require installed compatible PWA, HTTPS and OS support. Browser/device integration not tested. Preserve gallery.json and existing images during update.
+
+V16: CAD import uses bundled pure-Python ezdxf (lazy load). Native DXF entities retained for DXF-only sheets, blocks expanded. SVG preview/export is flattened for CAD imports; mixed CAD and SVG sheets cannot be exported as native DXF. Generator/SVG-only DXF export remains approximate. Busy indicator uses real stages, not percentages. Browser/Pyodide integration and mobile/desktop UI require testing.
