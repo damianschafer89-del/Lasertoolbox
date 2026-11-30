@@ -6,3 +6,6 @@ Modifications: browser worker/bridge, mobile UI, PWA, exports, sharing, global t
 Application modifications distributed under GPL-3.0-or-later. No warranty. See LICENSE.txt and source.zip.
 External runtime: Pyodide (MPL-2.0), NumPy, Pillow, Shapely, PyYAML, SciPy, affine, qrcode, typing_extensions, micropip; loaded externally, see worker.js and respective upstream license notices. No claim that all third-party licensing has been independently audited.
 V9 — 2026-11-30: zentrale Material- und Plattenparameter, Favoriten, Kalibrierungsstück, konservatives gruppenbasiertes Rechteck-Nesting, Cache- und Statusverbesserungen. Engine unverändert. GPL-3.0-or-later.
+V10 — 2026-11-30: material profiles, slot and finger joint calibration, effective burn, public photo gallery with GitHub Contents API, schematic ClosedBox assembly preview. Original engine unchanged. GPL-3.0-or-later.
+
+V11 (2026-11-30): multi-strategy MaxRects rectangular packing and compact responsive interface.
