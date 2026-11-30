@@ -1,0 +1,6 @@
+Laser Toolbox V9 — unabhängige GPL-Weiterentwicklung von Boxes.py.
+Betreiber: vor öffentlicher Veröffentlichung Name und Kontakt des Verantwortlichen ergänzen. Diese Datei ist ein Entwurf, keine abschliessende Datenschutzerklärung.
+Hosting: GitHub Pages (GitHub/Microsoft). Externe Downloads: jsDelivr, PyPI und Paket-CDNs von Pyodide. Diese Anbieter können IP-Adresse und technische Verbindungsdaten verarbeiten, auch ausserhalb der Schweiz. Einstellungen und Cache verbleiben im Browser und können über die Browser-Einstellungen gelöscht werden. Konstruktionen werden im Browser berechnet. Teilen übergibt Dateien auf ausdrücklichen Wunsch an die gewählte App. Keine eigene Anmeldung oder Analysefunktion vorgesehen.
+Informationen zu Anbietern: https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement ; https://www.jsdelivr.com/terms/privacy-policy ; https://pypi.org/policy/privacy/
+Betroffenenrechte: Auskunft, Berichtigung und gegebenenfalls Löschung beim Verantwortlichen; Kontakt vor Veröffentlichung ergänzen.
+GPL: LICENSE.txt, NOTICE.txt und source.zip. Originalprojekt https://github.com/florianfesti/boxes. Keine Originalfotos in der Bedienoberfläche; technische Vorschaubilder aus V8 übernommen. Bildrechte und Markenprüfung bleiben offen.

@@ -1,14 +1,1 @@
-Laser Toolbox V5 – experimentelle Browserfassung
-ZIP entpacken. Im Ordner einen lokalen Webserver starten: python -m http.server 8000
-Dann http://localhost:8000 öffnen. Alternativ Dateien in ein separates GitHub-Pages-Repository hochladen.
-Erster Start benötigt Internet (Pyodide und Python-Abhängigkeiten). Offline-Cache ist experimentell. Nicht direkt per Doppelklick öffnen.
-SVG und natives LightBurn-Format sind vorgesehen. DXF benötigt im Original externe Programme und ist hier nicht enthalten.
-Original Boxes.py von Florian Festi, GPL-3.0-or-later. Engine-Quellcode in engine.zip, Browserintegration in worker.js und bridge.py.
-
-V4: Original sample photographs from Boxes.py, resized for local display.
-
-V5: Modellbilder direkt in index.html eingebettet; kein samples-Ordner erforderlich.
-
-V6: App-Installation und Datei-Teilen. LightBurn zum Teilen zweimal antippen.
-
-V7: DXF in mm, kubische Kurven als Polylinien (0.02 mm Toleranz), CAD-Text statt Schriftkonturen; PNG/JPEG aus SVG.
+V9 TESTVERSION. Alle Dateien gemeinsam auf HTTPS/GitHub Pages bereitstellen. Keine Veröffentlichung vor Ergänzung der Betreiberangaben und Prüfung offener Lizenzfragen empfohlen. Offline-Cache erst nach vollständigem Online-Start unter aktivem Service Worker; ggf. zwei Online-Starts. Browser kann Cache entfernen. Nesting nutzt Bauteilgruppen und 0/90 Grad; SVG/PNG/JPEG je Platte, DXF/LBRN2 nur Originalanordnung. Keine Garantie optimaler Materialausnutzung. GitHub-Historie: alte index.html-Versionen können Fotos enthalten. Vor einer Historienumschreibung Backup erstellen und GitHub-Anleitung beachten: https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository . Keine automatische Löschung. Quellcode: source.zip enthält Upstream und App; engine.zip unverändert aus V8. App ohne Build-Schritt. Vorschaubilder sind aus V8 übernommen; reproduzierbare Bilderstellung noch offen.
