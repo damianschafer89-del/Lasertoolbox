@@ -36,3 +36,5 @@ V21: Burn = Gesamtschnittbreite / 2, immer. Optionales Passungsübermass in mm r
 
 V21.1: Neue Materialprofile über Neues Profil starten mit 0.163 mm Gesamtschnittbreite (editierbar, Schritt 0.001 mm). Bestehende Profile und gespeicherte Einstellungen bleiben unverändert.
 V23: lokale Materialbibliothek, 333 Kombinationen; Standard 0.163 mm; Kalibrierung und JSON-Backup erhalten. Basis V21.1 ohne GitHub-Materialtoken.
+
+V24: Exportdateien werden vor dem Teilen vorbereitet. SVG/DXF werden als ZIP geteilt; ZIP mit allen Platten wählbar. DXF unterstützt zusammengesetzte Pfade und getrennte Konturen. Android/WhatsApp Praxistest erforderlich.
