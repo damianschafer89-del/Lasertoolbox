@@ -31,3 +31,8 @@ Import ist nicht garantiert. Galerie-Datei bei Update nicht überschreiben,
 falls bereits eigene Fotos hinterlegt sind.
 
 V20 – Materialprofil im Kopf, deutsche Generatornamen (Originalübersetzung plus Ergänzungen), sprachabhängige Felder, sichtbarer Berechnungsstatus und Wiederanlauf der Engine. V19-Kalibrierung ist nun ausdrücklich in index.html eingebunden. Die Python-Geometrie und packParts bleiben unverändert. Fehlende Übersetzungen von Beschreibungen und Hilfetexten bleiben teilweise englisch. Abbruch beendet den Python-Worker; synchrones Nesting im Hauptthread ist nicht sofort unterbrechbar. Erster Engine-Start benötigt Internet. Android-Start und Browser-Integration müssen auf einem echten Gerät geprüft werden.
+
+V21: Burn = Gesamtschnittbreite / 2, immer. Optionales Passungsübermass in mm reduziert das native FingerJoint-Spiel (relative Einheiten intern). Zapfen unverändert, Gegenkanten und Fingerlöcher enger. Alte Profile behalten Material und Schnittbreite; Passung deaktiviert bis neu kalibriert. Sonderverbindungen ohne FingerJoint werden nicht korrigiert. Kalibrierung mit f/F/h, Schwarz und Blau schneiden, Grün gravieren.
+
+V21.1: Neue Materialprofile über Neues Profil starten mit 0.163 mm Gesamtschnittbreite (editierbar, Schritt 0.001 mm). Bestehende Profile und gespeicherte Einstellungen bleiben unverändert.
+V23: lokale Materialbibliothek, 333 Kombinationen; Standard 0.163 mm; Kalibrierung und JSON-Backup erhalten. Basis V21.1 ohne GitHub-Materialtoken.

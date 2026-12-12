@@ -17,8 +17,17 @@ def fields(name,lang="de"):
  return json.dumps(result)
 def generate(name,values,fmt):
  b=classes[name](); b.translations=tr
- args=[k+'='+str(v) for k,v in json.loads(values).items()]+['--format='+fmt]
+ params=json.loads(values)
+ fit=float(params.pop('--cv-fit',0))
+ args=[k+'='+str(v) for k,v in params.items()]+['--format='+fmt]
  b.parseArgs(args)
+ import math
+ if not math.isfinite(fit) or fit<0 or fit>=b.thickness/2: raise ValueError("Ungültiges Passungsübermass")
+ b.cv_fit=fit
+ if fit:
+  settings=b.edgesettings.setdefault("FingerJoint", {})
+  settings["play"]=float(settings.get("play",0))-fit/b.thickness
+  if min(float(settings.get("finger",2)),float(settings.get("width",1)))*b.thickness + settings["play"]*b.thickness <= 2*b.burn: raise ValueError("Fingeröffnung zu klein")
  if getattr(b,'layout',None)=='__GENERATE__' and hasattr(b,'generate_layout'): b.layout=b.generate_layout()
  b.metadata['reproducible']=True
  b.open(); b.render(); data=b.close().getvalue()
@@ -31,9 +40,9 @@ class CVCorner19(Boxes):
   super().__init__()
   self.addSettingsArgs(edges.FingerJointSettings)
  def render(self):
-  for edge in ('f','F'):
+  for edge in ('f','F','h'):
    def mark():
-    self.text(f'Burn {self.burn:.3f} mm', 50, 13, align='middle center', fontsize=3, color=Color.ETCHING)
+    self.text(f'FIT {self.cv_fit:.3f} MM', 50, 13, align='middle center', fontsize=3, color=Color.ETCHING)
    self.rectangularWall(100,25,[edge,'e','e','e'],callback=[mark],move='up')
 classes['CVCorner19']=CVCorner19
 # Internal calibration model must not appear in the public catalog.
