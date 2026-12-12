@@ -38,3 +38,5 @@ V21.1: Neue Materialprofile über Neues Profil starten mit 0.163 mm Gesamtschnit
 V23: lokale Materialbibliothek, 333 Kombinationen; Standard 0.163 mm; Kalibrierung und JSON-Backup erhalten. Basis V21.1 ohne GitHub-Materialtoken.
 
 V24: Exportdateien werden vor dem Teilen vorbereitet. SVG/DXF werden als ZIP geteilt; ZIP mit allen Platten wählbar. DXF unterstützt zusammengesetzte Pfade und getrennte Konturen. Android/WhatsApp Praxistest erforderlich.
+
+V25: Originaldateien direkt teilen; bei Ablehnung Download mit Wiederholbutton. ZIP bleibt optional. LightBurn bei erstmaliger Erstellung direkt zum Download angeboten. Kein Versandnachweis durch Web Share API.
