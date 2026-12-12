@@ -1,0 +1,1 @@
+if(parent!==window){document.querySelector('header').style.setProperty('display','none','important');document.documentElement.classList.add('embedded28')}
