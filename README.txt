@@ -17,3 +17,17 @@ CUTVION V15: based on V14.1. Theme and core UI language preferences are local. G
 V16: CAD import uses bundled pure-Python ezdxf (lazy load). Native DXF entities retained for DXF-only sheets, blocks expanded. SVG preview/export is flattened for CAD imports; mixed CAD and SVG sheets cannot be exported as native DXF. Generator/SVG-only DXF export remains approximate. Busy indicator uses real stages, not percentages. Browser/Pyodide integration and mobile/desktop UI require testing.
 
 V17: Direct DXF/SVG open button, explicit import mode, visible errors, automatic preview after successful import, unique Android share inbox entries and expanded MIME registration. Android share target registration requires supported installed PWA; reinstall may be necessary. Real-device testing pending.
+
+V18: direct ASCII DXF import, original DXF retained for CAD export; extended CAD fallback. Android share registration accepts generic file types; real device verification pending.
+
+V19: Schnittbreite und optionaler globaler Burn mit Checkbox; bestehende
+V18-Passungswerte bleiben beim Update aktiv, sofern zuvor eingetragen.
+Kalibrierung: 50-mm-Quadrat ohne Burn, X/Y messen, Kontrollquadrat mit
+Korrektur, erneut messen. Grün gravieren, Schwarz schneiden; kein weiterer
+Offset in LightBurn. 100-mm-Fingerzinken-Prüfpaare verwenden Boxes.py f/F.
+Desktop: grosse Vorschau, scrollbare Seite, einklappbare Plattenparameter.
+SVG-Generatorgruppen aus V18 bleiben erhalten; LightBurn-Gruppierung beim
+Import ist nicht garantiert. Galerie-Datei bei Update nicht überschreiben,
+falls bereits eigene Fotos hinterlegt sind.
+
+V20 – Materialprofil im Kopf, deutsche Generatornamen (Originalübersetzung plus Ergänzungen), sprachabhängige Felder, sichtbarer Berechnungsstatus und Wiederanlauf der Engine. V19-Kalibrierung ist nun ausdrücklich in index.html eingebunden. Die Python-Geometrie und packParts bleiben unverändert. Fehlende Übersetzungen von Beschreibungen und Hilfetexten bleiben teilweise englisch. Abbruch beendet den Python-Worker; synchrones Nesting im Hauptthread ist nicht sofort unterbrechbar. Erster Engine-Start benötigt Internet. Android-Start und Browser-Integration müssen auf einem echten Gerät geprüft werden.
