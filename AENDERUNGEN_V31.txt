@@ -1,0 +1,7 @@
+CUTVION V31 – Basis V30
+- Teilkreisfolgende Langlöcher für runde Bohrbilder auf runden und eckigen Flanschen, auch mit Versatz.
+- Eingabe abgewickelte Gesamtlänge (Mittellinienbogen + Breite) oder Verdrehwinkel. Anzeige des Mittellinienwinkels.
+- Analytische Kreisbögen in SVG, DXF, STEP; Union und Flächenberechnung unterstützen rückläufige Innenbögen.
+- 2D-Diagnose: rote überstehende Flächen, rote Innenöffnungsüberschneidungen, orange sonstige Überschneidungen, rote Stegmarkierungen (näherungsweise). Bei ungültiger Geometrie auch im 3D-Modus Wechsel auf 2D-Diagnose. Keine Diagnosefarben in Exporten. Mindeststeg und Aussenüberschreitung sperren Fertigungsexport; beabsichtigte vereinigte Öffnungen bleiben zulässig, sofern keine Materialinsel entsteht.
+- Tests: Node Syntax, analytische Flächen, mm/Grad, Aussenüberschreitung, überlappende Bogenlanglöcher. Drei STEP-Modelle mit nativem OpenCascade eingelesen, gültig. Browser-/Android-Test offen. Keine echte 3D-Fehlermarkierung; Stegprüfung nutzt abgetastete Konturen. Tooltip-Verhalten auf Touch nicht geprüft.
+- Keine Dateien löschen. Update nur für V30.
