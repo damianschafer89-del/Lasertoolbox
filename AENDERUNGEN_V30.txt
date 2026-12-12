@@ -1,0 +1,27 @@
+CUTVION V30 – Stabilitätsupdate (Basis V29)
+- Werkzeuge bleiben als gleich grosse, unsichtbare Frames erhalten; CAD-Rendering pausiert im Hintergrund.
+- Service Worker nur im Hauptfenster; externe Bibliotheks-Caches werden separat erhalten.
+- Messung über Pointer-Ereignisse, Bewegungsfilter, sichtbare Punkte und Linie.
+- CAD-Datei in IndexedDB, Perspektive, Schnitt und Messpunkte lokal gespeichert.
+- Boxenparameter, Importgeometrien und berechnete Platten lokal gespeichert; Flanschansicht gespeichert.
+- Pull-to-refresh per CSS unterdrückt; Neues Projekt pro Werkzeug.
+- Keine Dateien löschen. UPDATE nur auf V29; sonst FULL.
+Tests: JS-Syntax aller Skripte und Inline-Skripte; ZIP-Integrität und Diff. Browsernavigation durch ERR_BLOCKED_BY_ADMINISTRATOR blockiert. Keine praktische Android-, STEP- oder IndexedDB-End-to-End-Prüfung. Lokale Speicherung abhängig von Browserquota und erfolgreichem Schreibvorgang. Exakte CAD-Messung weiterhin nicht implementiert.
+Geänderte Dateien:
+AENDERUNGEN_V30.txt
+box.html
+box30.js
+cutvion15.js
+flange.html
+flange.js
+flange30.js
+index.html
+shell28.css
+shell28.js
+storage30.js
+sw.js
+v20.js
+viewer28.html
+viewer28.js
+viewer29.js
+viewer30.js
