@@ -40,3 +40,5 @@ V23: lokale Materialbibliothek, 333 Kombinationen; Standard 0.163 mm; Kalibrieru
 V24: Exportdateien werden vor dem Teilen vorbereitet. SVG/DXF werden als ZIP geteilt; ZIP mit allen Platten wählbar. DXF unterstützt zusammengesetzte Pfade und getrennte Konturen. Android/WhatsApp Praxistest erforderlich.
 
 V25: Originaldateien direkt teilen; bei Ablehnung Download mit Wiederholbutton. ZIP bleibt optional. LightBurn bei erstmaliger Erstellung direkt zum Download angeboten. Kein Versandnachweis durch Web Share API.
+
+V26: Flanschgenerator über Link im Kopf. Eigenständige Seite, lokal gespeicherter Entwurf, Nennmass-Exporte ohne Kerf. STEP AP214 mit analytischen Zylinder- und Planflächen, DXF LINE/ARC/CIRCLE. PDF enthält gerasterte Zeichnung. Bild teilen nach Vorbereitung; CAD-Dateien herunterladen. Kollisionsprüfung bei nichtkreisförmigen Konturen basiert auf abgetasteten Rändern, keine Fertigungsfreigabe. Browser/Android nicht praktisch geprüft. 
