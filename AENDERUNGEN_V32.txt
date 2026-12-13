@@ -1,0 +1,8 @@
+CUTVION V32 – Änderungen gegenüber V31
+- Analytische Materialdifferenz aus Linien und Kreisbögen; offene Ausschnitte und überlappende Öffnungen zulässig.
+- Gemeinsame Restmaterialkonturen für 2D, 3D, DXF, SVG, STEP und Flächenberechnung; getrennte Körper mit Bestätigung beim Einzel-/ZIP-Export.
+- Orange Hinweise in 2D; keine Sperre bei zu kleinem Steg. Keine Materialfläche oder nicht berechenbare Kontur sperrt Export.
+- Neues Projekt behält Grundform: Rechteck 200 x 100, Runddeckel Ø200, keine Öffnungen/Bohrbilder, Dicke 10 mm. Bestehende Projekte bleiben erhalten.
+- X/Y-Achsen in vermasster Vorschau, X/Y-Beschriftung der Rechteckmasse.
+Tests: 9 STEP-Modelle mit OpenCascade gültig, Volumen entsprechend analytischer Fläche; vollständiger Materialabtrag erkannt. JS-Syntax und ZIP geprüft. Browser/Android und PDF-Rasterexport nicht praktisch getestet. Tangentiale Grenzfälle und Mindeststegprüfung nicht vollständig abgesichert. Orange Markierungen nur in 2D; 3D zeigt Restmaterial.
+Keine Dateien löschen.
